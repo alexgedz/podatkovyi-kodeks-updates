@@ -1,9 +1,9 @@
 {
-  "version": "2026-11-01",
-  "database_revision": 24,
-  "database_url": "https://github.com/alexgedz/podatkovyi-kodeks-updates/releases/download/test-r24/pku_2026-11-01_r24_TEST_ONLY.db",
-  "sha256": "97db2a60aeab0d9a2a5bee5382ca3e647734cdd69e208c8f195a3473bbc8fdd4",
-  "size": 9265152,
+  "version": "2026-11-28",
+  "database_revision": 26,
+  "database_url": "https://github.com/alexgedz/podatkovyi-kodeks-updates/releases/download/r26/pku_2026-11-28_r26.db",
+  "sha256": "6d037b07e1b12b3161930b0d89aecfe4be50965a5bebf33d1a39d3b215be688d",
+  "size": 9383936,
   "history": {
     "revision": 2,
     "database_url": "https://github.com/alexgedz/podatkovyi-kodeks-updates/releases/download/history-r2/pku_history_20260917_20261101.db",
