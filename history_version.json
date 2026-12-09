@@ -1,6 +1,6 @@
 {
-  "history_revision": 1,
-  "history_url": "https://github.com/alexgedz/podatkovyi-kodeks-updates/releases/download/history-r1/pku_history_r1.db",
-  "sha256": "596c47345617c5af9031e08cefa0dfda8f24aad1ba16ccbb0fe87e364f4db3e7",
-  "size": 7172096
+  "history_revision": 3,
+  "history_url": "https://github.com/alexgedz/podatkovyi-kodeks-updates/releases/download/history-r3/pku_history_20260917_20261128.db",
+  "sha256": "c449048b33aff890132b7428283aad517d3cbd522dfee9846533b5bd7c516cc9",
+  "size": 14512128
 }
